@@ -1,0 +1,22 @@
+skills_list = [
+    "python",
+    "java",
+    "c",
+    "c++",
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "nodejs",
+    "sql",
+    "mysql",
+    "mongodb",
+    "git",
+    "github",
+    "machine learning",
+    "deep learning",
+    "tensorflow",
+    "pandas",
+    "numpy",
+    "streamlit"
+]
